@@ -1,5 +1,7 @@
 # Preciouss
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 跨平台个人记账系统，基于 Beancount v3 生态，管理中国大陆和香港的多个银行、支付平台和券商账户。
 
 ## 解决的问题
@@ -192,4 +194,4 @@ uv run mypy src/preciouss/
 
 ## License
 
-MIT
+MITNC-1.0 (`LICENSE`)
